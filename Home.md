@@ -5,6 +5,12 @@
 - **Website and docs:** https://chronic8000.github.io/aqemu/
 - **Bugs and requests:** https://github.com/chronic8000/aqemu/issues
 
+## Get support
+**Stuck? We reply.** Pick whichever suits you:
+- **Facebook:** message or comment on the [Chronic Engineering Page](https://www.facebook.com/profile.php?id=61596274823653). Bugs reported there get logged on GitHub.
+- **GitHub:** open an issue at [GitHub Issues](https://github.com/chronic8000/aqemu/issues). In the app, **Help → Copy setup for a GitHub issue** copies your AQEMU version, host and QEMU path.
+- **Docs:** [[Troubleshooting and FAQ|Troubleshooting-and-FAQ]] · [[Documentation]] · [website docs](https://chronic8000.github.io/aqemu/docs/)
+
 The New VM Wizard has **230 operating system profiles**, and AQEMU's machine catalog lists **1,175 QEMU machine types**. See [[Guest Operating Systems|Guest-Operating-Systems]].
 
 These pages mirror the **Docs v1** in the repo's [`docs/`](https://github.com/chronic8000/aqemu/tree/master/docs) folder (last updated 31 October 2026). Each page links to its website version.

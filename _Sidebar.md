@@ -1,5 +1,10 @@
 **[[Home]]**
 
+**Stuck? We reply.**
+- [Facebook Page](https://www.facebook.com/profile.php?id=61596274823653) (message or comment)
+- [GitHub Issues](https://github.com/chronic8000/aqemu/issues)
+- [[Troubleshooting and FAQ|Troubleshooting-and-FAQ]]
+
 **Start here**
 - [[Docs home|Documentation]]
 - [[Install from the Store|Install-from-the-Microsoft-Store]]
